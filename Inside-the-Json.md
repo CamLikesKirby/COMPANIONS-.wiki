@@ -1,5 +1,7 @@
 This page will tackle all the vaules in the json
 
+### The Normals
+
 baseCharacter: What the game will normally use if a song doesn't require a variant, literally just name it the json file name. 
 
 nameTagPath: The image used in the selector, usually located in images/charSelect
