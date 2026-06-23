@@ -1,0 +1,1 @@
+Make a fork, go the pull request tab and press "New pull request" and comment about the changes you made
