@@ -24,8 +24,6 @@ playerFileReplacement: Tries to detect the directory here instead
 
 playableVerifiactionCheck: (Ok this one could get removed since it does nothing looking at the existing json and code)
 
-isFNF2: Prevents the companion from disappearing when they have a main player that has a similar name to them.
-
 compatibleSongs: String Array, the songs that are not in this script will be grayed out. (Though its only visual)
 
 hideWhenPlayer: String Array, If one of the characters in the array the companion will not show up. (doesn't really work properly yet)
