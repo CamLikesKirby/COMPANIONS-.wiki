@@ -12,29 +12,9 @@ songVariationName: The end signature from the vocals
 
 freeplayId: The name of the json in data/players
 
-specificPlayerName: fill this if the player json isn't named the same as the baseCharacter vaule
-
-baseGameAndModFile: Makes it so that it checks the main player json or the mod player json to see if the mod is active or not
-
 skipDance: Makes the companion skip the dance, for mods that handle the dancing themselves. Enable this is the idle animation seems jittery.
 
-modFolder: (I actually don't know if this needed but if the companion doesn't show up, put the mod folder name of the mod here)
-
 playerFileReplacement: Tries to detect the directory here instead
-
-playableVerifiactionCheck: (Ok this one could get removed since it does nothing looking at the existing json and code)
-
-compatibleSongs: String Array, the songs that are not in this script will be grayed out. (Though its only visual)
-
-hideWhenPlayer: String Array, If one of the characters in the array the companion will not show up. (doesn't really work properly yet)
-
-### Time for the variants array!
-
-songsInOrder: The songs for the variants below
-
-variantsInOrder: The variants for the songs above
-
-Make sure these are in order with eachother
 
 ### Icons!
 
@@ -51,12 +31,7 @@ Make sure these are in order with eachother
 
 The normal X and Y is the base that your companion you will be using, while the others add/subtract from the base X/Y
 
-You can guess what they do based off their names so we can go to the last values
-
-stagesInOrder: The stages for the X and Y values below.
-
-xys: Float Array, the Xs and Ys for the stages above.
-
+You can guess what they do based off their names.
 
 ### End
 
