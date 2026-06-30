@@ -16,10 +16,17 @@ skipDance: Makes the companion skip the dance, for mods that handle the dancing 
 
 playerFileReplacement: Tries to detect the directory here instead
 
+defaultVocalVolume (Float): How loud the companions vocals will be
+
 ### Icons!
 
 normal: the icon the character will normally use
+
 hasPixel: Can be used as a bool to dictate if the companion also has a icon called (normal)-pixel for pixel stages. You can also use it has a string if the pixel icon has a more unique name.
+
+FlipX: If the icon should be flipped or not (automatically true)
+
+FlipPixelX: If the pixel icon should be flipped or not (automatically true)
 
 (icons) songsInOrder: The songs for the icon variants below
 
