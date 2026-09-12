@@ -18,7 +18,7 @@ playerFileReplacement: Tries to detect the directory here instead
 
 defaultVocalVolume (Float): How loud the companions vocals will be
 
-(ONLY IN UPDATE 3.3.5) noteStyle: The notestyle ONLY the companion will have.
+noteStyle: The notestyle ONLY the companion will have.
 
 ### Icons!
 
