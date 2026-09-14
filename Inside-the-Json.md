@@ -10,6 +10,8 @@ nameTagPath: The image used in the selector, usually located in images/charSelec
 
 songVariationName: The end signature from the vocals
 
+reSize (automatically true): If the companion should resize to the main player. 
+
 <img width="152" height="74" alt="image" src="https://github.com/user-attachments/assets/de8aca39-c44b-4d9a-a5d4-e7e017fd341e" />
 
 freeplayId: The name of the json in data/players
