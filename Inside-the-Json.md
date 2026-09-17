@@ -16,7 +16,7 @@ reSize (automatically true): If the companion should resize to the main player.
 
 freeplayId: The name of the json in data/players
 
-skipDance: Makes the companion skip the dance, for mods that handle the dancing themselves. Enable this is the idle animation seems jittery.
+skipDance: Makes the companion skip the dance, for mods that handle the dancing themselves. Enable this if the idle animation seems jittery.
 
 playerFileReplacement: Tries to detect the directory here instead
 
