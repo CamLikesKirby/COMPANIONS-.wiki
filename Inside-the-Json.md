@@ -34,6 +34,8 @@ FlipX: If the icon should be flipped or not (automatically true)
 
 FlipPixelX: If the pixel icon should be flipped or not (automatically true)
 
+muti(Float): In Pixel Stages, the muti will be multiplied with the icon. Set this to 1 if the pixel icon suddenly becomes big.
+
 (icons) songsInOrder: The songs for the icon variants below
 
 uniqueIconsInOrder: The icon variants for the songs above
